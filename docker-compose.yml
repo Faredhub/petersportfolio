@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  portfolio-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: portfolio-frontend
+    ports:
+      - "7012:80" # Maps port 7012 of the host to port 80 of the container
+    restart: always
