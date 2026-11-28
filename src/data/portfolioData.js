@@ -15,7 +15,7 @@ export const personalInfo = {
     primary: "faredlukadeo15@gmail.com",
   },
   summary:
-    "Passionate Web Developer who loves building clean, user-friendly websites using HTML, CSS, and JavaScript. Focused on creating responsive designs that look great on any device while ensuring code is optimized for speed and performance.",
+    "Passionate  Web Developer who loves building clean, user-friendly websites using HTML, CSS, and JavaScript. Focused on creating responsive designs that look great on any device while ensuring code is optimized for speed and performance.",
   resumeUrl: "/Dibyagyani_Mohanta_Resume.pdf",
 };
 
